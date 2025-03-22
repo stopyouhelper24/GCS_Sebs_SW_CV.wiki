@@ -4,7 +4,7 @@ UI Version 3.6
 ### SecureAppCheck(ID As String, IDFormName As Form, IDVersionCheck As String)
 ### ChangeSearchButton(BOOL As Boolean)
 ### ThemeChanger()
-### Public Sub ThemeLoader(ss As String, Optional FormName As Form = Nothing)
+### ThemeLoader(ss As String, Optional FormName As Form = Nothing)
 ### AppID(d As String)
 ### StartmenuLoader(Boo As Object, Value_ As Boolean)
 ### UpdateVersion(Text_ As String, BB As Object)
